@@ -8,7 +8,7 @@ namespace FHCollection.ApiCore
     /// <summary>
     /// 测试样例
     /// </summary>
-    public class Book : AuditedAggregateRoot<Guid>
+    public class Book : AuditedEntity<Guid>
     {
         public string Name { get; set; }
 
